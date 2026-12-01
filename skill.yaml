@@ -1,0 +1,6 @@
+name: spoken_audio_verification
+title: Spoken Audio Verification
+description: Verify a finished spoken-audio render by transcription against its script before delivery, when volume and pause checks would miss repeated or invented words.
+category: Media
+amends:
+  skill: spoken_audio
